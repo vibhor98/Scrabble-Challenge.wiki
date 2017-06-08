@@ -9,11 +9,11 @@ __Step 1: Taking input__
 
 This programs starts by taking any random string provided by the user as it's input{*Returns an error if the user does not enters a string!!!*}. Using that string the player has to create some words.
 
-_Step 2: Checking the validity of the words_
+__Step 2: Checking the validity of the words__
 
 *We have used the very popular sowpods.txt file to check for the validity of the words as this dictionary contains all the possible words in English.* The word list is made by retrieving each word from the file sowpods.txt. Then the script compares the letters of every word in the word list with the rack entered by the user. If all the letters of that word is available in the rack, then it's a valid word that can be made out of the rack entered. The code also takes care of the repeated letters of the string entered, so as to ensure that it does not lead to the formation of a wrong word.
 
-_Step 3: Scoring_
+__Step 3: Scoring__
 
 If the word formed is checked as valid then scores are awarded as follows:
 1 Point - A, E, I, L, N, O, R, S, T and U.
@@ -25,7 +25,7 @@ If the word formed is checked as valid then scores are awarded as follows:
 10 Points - Q and Z.
 
 
-_Step 4:Game Ends_
+__Step 4:Game Ends__
 
 The final step is where the list of valid words along with their scrabble score is displayed. The player has to select the word which has the highest scrabble score in order to earn the maximum points.
 

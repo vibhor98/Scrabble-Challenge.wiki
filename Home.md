@@ -16,6 +16,8 @@ __Step 2: Checking the validity of the words__
 __Step 3: Scoring__
 
 If the word formed is checked as valid then scores are awarded as follows:
+
+
 1 Point - A, E, I, L, N, O, R, S, T and U.
 
 
@@ -42,6 +44,6 @@ __Step 4:Game Ends__
 The final step is where the list of valid words along with their scrabble score is displayed. The player has to select the word which has the highest scrabble score in order to earn the maximum points.
 
 
-__Bingo!!!These basic steps can help anyone win this mind game easily.__
+___Bingo!!!These basic steps can help anyone win this mind game easily.___
 
 Here is the link to the problem --  http://wiki.openhatch.org/Scrabble_challenge

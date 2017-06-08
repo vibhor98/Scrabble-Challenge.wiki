@@ -17,11 +17,23 @@ __Step 3: Scoring__
 
 If the word formed is checked as valid then scores are awarded as follows:
 1 Point - A, E, I, L, N, O, R, S, T and U.
+
+
 2 Points - D and G.
+
+
 3 Points - B, C, M and P. 
-4 Points - F, H, V, W and Y. 
-5 Points - K. 
-8 Points - J and X. 
+
+
+4 Points - F, H, V, W and Y.
+
+ 
+5 Points - K.
+
+ 
+8 Points - J and X.
+
+ 
 10 Points - Q and Z.
 
 
